@@ -1,28 +1,19 @@
 n = int(input())
-x = n
-print(x)
+t = n
+
+while  t > 0:
+
+    if t % 3 == 0 and t % 5 != 0:
+        print(t)
 
 
-if n % 3 == 0 :
-    while n > 0:
-        while n % 5 == 0:
-                    n = n - 3
-        print(n)
-        n = n - 3
     
-elif x % 5 == 0 :
-    while x > 0:
-       
-       
-        while x % 3 == 0:
-            x = x - 5
-        
-        print(x)
-        
-        x = x - 5
+    t = t - 3
 
-else:
-    print("nie ma takich dzielnikow")
+while n > 0:
 
+    if n % 5 == 0 and n % 3 != 0:
+        print(n)
 
-#cos nie wyszlo
+    n = n - 1
+    
